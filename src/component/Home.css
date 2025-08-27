@@ -1,0 +1,14 @@
+.home {
+  display: flex;
+  align-items: center; 
+  gap: 40px; 
+  padding: 130px;
+}
+
+.logo-img {
+  width: 350px; 
+  height: auto;
+  border-radius: 10px; 
+}
+
+

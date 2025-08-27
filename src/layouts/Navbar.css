@@ -1,0 +1,25 @@
+
+.navbar {
+  height: 11vh;
+  display: flex;
+  justify-content: flex-end;
+  position: fixed;
+  right: 50px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-button {
+  text-decoration: none;
+  color: #2f725aff;
+  font-weight: bold;
+  font-size: 20px;
+  padding-top: 10px;
+}
+
